@@ -95,8 +95,8 @@ export default function Landing() {
             variants={fadeUp}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm font-medium mb-8"
           >
-            <span className="w-2 h-2 bg-accent-mint rounded-full animate-pulse" />
-            Now with AI-powered automation
+            <span className="w-2 h-2 rounded-full animate-pulse" />
+            
           </motion.p>
 
           <motion.h1
